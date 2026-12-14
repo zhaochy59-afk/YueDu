@@ -1,0 +1,18 @@
+{
+  "name": "novel-website",
+  "version": "1.1.0",
+  "description": "阅卷小说 - 在线小说阅读网（含用户登录与评论功能）",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "12.10.0",
+    "express": "^4.21.0"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.10.0": true
+  }
+}

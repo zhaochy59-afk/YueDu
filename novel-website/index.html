@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>阅卷小说 - 在线小说阅读网</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <span class="logo-icon">书</span>
+                <span class="logo-text">阅卷小说</span>
+            </div>
+            <nav class="nav-categories" id="navCategories">
+                <!-- 类型导航由 JS 动态生成 -->
+            </nav>
+            <div class="user-area" id="userArea">
+                <!-- 用户区域由 JS 动态生成 -->
+            </div>
+        </div>
+    </header>
+
+    <!-- 搜索横幅区 -->
+    <section class="banner">
+        <div class="banner-content">
+            <h1 class="banner-title">读万卷书，行万里路</h1>
+            <p class="banner-subtitle">海量精品小说，畅享阅读时光</p>
+            <div class="search-box">
+                <div class="search-type-switch">
+                    <button class="search-type-btn active" data-type="title">按书名</button>
+                    <button class="search-type-btn" data-type="author">按作者</button>
+                </div>
+                <input type="text" id="searchInput" class="search-input" placeholder="请输入书名进行搜索">
+                <button id="searchBtn" class="search-btn">搜索</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主体内容区 -->
+    <main class="main-content">
+        <!-- 工具栏 -->
+        <div class="toolbar">
+            <div class="result-info">
+                <span id="currentCategory">全部</span>
+                <span class="separator">/</span>
+                <span>共 <strong id="resultCount">0</strong> 部作品</span>
+            </div>
+            <div class="sort-bar">
+                <span class="sort-label">排序：</span>
+                <button class="sort-btn active" data-sort="default">综合</button>
+                <button class="sort-btn" data-sort="words-desc">字数多</button>
+                <button class="sort-btn" data-sort="words-asc">字数少</button>
+                <button class="sort-btn" data-sort="title">书名</button>
+            </div>
+        </div>
+
+        <!-- 小说卡片网格 -->
+        <div class="novel-grid" id="novelGrid">
+            <!-- 卡片由 JS 动态生成 -->
+        </div>
+
+        <!-- 空状态 -->
+        <div class="empty-state" id="emptyState" style="display:none;">
+            <div class="empty-icon">📚</div>
+            <p class="empty-text">未找到相关小说</p>
+            <p class="empty-hint">试试其他关键词或类型吧</p>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>阅卷小说 &copy; 2026 | 仅供学习阅读使用</p>
+    </footer>
+
+    <!-- 小说详情弹窗 -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- 详情内容由 JS 动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast 提示 -->
+    <div id="toast" class="toast"></div>
+
+    <!-- 登录/注册弹窗 -->
+    <div class="modal-overlay" id="authOverlay">
+        <div class="modal modal-auth" id="authModal">
+            <button class="modal-close" id="authClose">&times;</button>
+            <div class="auth-body">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-mode="login">登录</button>
+                    <button class="auth-tab" data-mode="register">注册</button>
+                </div>
+                <form class="auth-form" id="authForm" autocomplete="off">
+                    <div class="auth-field">
+                        <label class="auth-label" for="authUsername">用户名</label>
+                        <input type="text" id="authUsername" class="auth-input" placeholder="2-20 个字符" required>
+                    </div>
+                    <div class="auth-field">
+                        <label class="auth-label" for="authPassword">密码</label>
+                        <input type="password" id="authPassword" class="auth-input" placeholder="至少 6 个字符" required>
+                    </div>
+                    <button type="submit" class="auth-submit" id="authSubmit">登录</button>
+                    <p class="auth-hint" id="authHint"></p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
