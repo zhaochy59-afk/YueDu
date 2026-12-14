@@ -4,6 +4,20 @@
 
 > 本仓库包含悦读的鸿蒙客户端与 Node.js 业务后端。AI 知识构建及问答引擎采用独立开源项目 [AI Reader V2](https://github.com/mouseart2025/AI-Reader-V2)，本项目负责移动端接入和业务集成。
 
+## 应用截图
+
+以下为鸿蒙模拟器中的实际运行界面。
+
+| 小说首页 | 正文阅读 | 阅读设置 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" width="220" alt="小说首页"> | <img src="docs/screenshots/reader.png" width="220" alt="正文阅读"> | <img src="docs/screenshots/reading-settings.png" width="220" alt="阅读设置"> |
+
+### AI 阅读助手与原文溯源
+
+| AI 小说问答 | 回答来源章节 | 来源原文与阅读器跳转 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/ai-chat.png" width="220" alt="AI 小说问答"> | <img src="docs/screenshots/ai-sources.png" width="220" alt="回答来源章节"> | <img src="docs/screenshots/source-text.png" width="220" alt="来源原文与阅读器跳转"> |
+
 ## 功能
 
 - 小说浏览、搜索、分类筛选、详情与章节目录。
