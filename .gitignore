@@ -1,0 +1,52 @@
+
+# IDE
+.idea/
+.vscode/
+local.properties
+
+# HarmonyOS build
+.hvigor/
+**/build/
+oh_modules/
+**/oh_modules/
+*.hap
+*.hsp
+*.app
+*.macrocall
+
+# Node.js
+node_modules/
+dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Database and runtime data
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Logs and backups
+*.log
+*.bak
+*.backup
+*backup*/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.jks
+*.pem
+*.key
+*.p7b
+
+# System files
+.DS_Store
+Thumbs.db
